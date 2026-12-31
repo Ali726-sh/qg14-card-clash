@@ -1,0 +1,1738 @@
+{
+  "version": 1,
+  "adminPasscodeHash": "045fbd81284b8c0d741cc75e23068daa:65e7e813b52af1bd7c508871d19cdd18ddbd6255d75e3c6f552f282a1176f98f00e2c69f36c53a9488d950144814fabdcf1fb6e893eda250b4d68bf67e70b7de",
+  "cards": [
+    {
+      "id": "qg14-card-001",
+      "cardNumber": 1,
+      "nameEn": "Kaito Ashblade",
+      "nameAr": "كايتو نصل الرماد",
+      "animeId": "crimson-oath",
+      "rarity": "mythic",
+      "attack": 2950,
+      "defense": 2150,
+      "element": "flame",
+      "traitId": "t-duelist",
+      "abilityId": "ab-ember-slash",
+      "artworkUrl": "/src/assets/images/card_crimson_blade_1798637160808.jpg",
+      "artStyleSeed": 1,
+      "enabled": true
+    },
+    {
+      "id": "qg14-card-002",
+      "cardNumber": 2,
+      "nameEn": "Lyra Frostveil",
+      "nameAr": "لايرا حجاب الصقيع",
+      "animeId": "aether-crown",
+      "rarity": "mythic",
+      "attack": 2400,
+      "defense": 2800,
+      "element": "aqua",
+      "traitId": "t-mystic",
+      "abilityId": "ab-arcane-veil",
+      "artworkUrl": "/src/assets/images/card_cyan_mage_1798637161892.jpg",
+      "artStyleSeed": 2,
+      "enabled": true
+    },
+    {
+      "id": "qg14-card-003",
+      "cardNumber": 3,
+      "nameEn": "Vex Nightshard",
+      "nameAr": "فيكس شظية الليل",
+      "animeId": "velvet-blades",
+      "rarity": "legendary",
+      "attack": 2780,
+      "defense": 1920,
+      "element": "shadow",
+      "traitId": "t-phantom",
+      "abilityId": "ab-shadow-step",
+      "artworkUrl": "/src/assets/images/card_violet_assassin_1798637161834.jpg",
+      "artStyleSeed": 3,
+      "enabled": true
+    },
+    {
+      "id": "qg14-card-004",
+      "cardNumber": 4,
+      "nameEn": "Aurelia Dawnspire",
+      "nameAr": "أوريليا برج الفجر",
+      "animeId": "solar-citadel",
+      "rarity": "legendary",
+      "attack": 2560,
+      "defense": 2680,
+      "element": "solar",
+      "traitId": "t-bastion",
+      "abilityId": "ab-solar-aegis",
+      "artworkUrl": "/src/assets/images/card_solar_paladin_1798637161687.jpg",
+      "artStyleSeed": 4,
+      "enabled": true
+    },
+    {
+      "id": "qg14-card-005",
+      "cardNumber": 5,
+      "nameEn": "Maomao",
+      "nameAr": "ماوماو",
+      "animeId": "anime-c499fe3d",
+      "rarity": "uncommon",
+      "attack": 0,
+      "defense": 0,
+      "element": "earth",
+      "traitId": "t-d2578dcf",
+      "abilityId": "ab-b7d679f0",
+      "artworkUrl": "/uploads/48375095-29dc-45e9-85d0-068806c71ac5.jpg",
+      "artStyleSeed": 5,
+      "enabled": true
+    },
+    {
+      "id": "qg14-card-006",
+      "cardNumber": 6,
+      "nameEn": "Ren Kurogane",
+      "nameAr": "رين كوروغاني",
+      "animeId": "tempest-school",
+      "rarity": "common",
+      "attack": 1205,
+      "defense": 1385,
+      "element": "flame",
+      "traitId": "t-sovereign",
+      "abilityId": "ab-volt-rush",
+      "artworkUrl": null,
+      "artStyleSeed": 6,
+      "enabled": true
+    },
+    {
+      "id": "qg14-card-007",
+      "cardNumber": 7,
+      "nameEn": "Sora Windrunner",
+      "nameAr": "سورا عدّاء الرياح",
+      "animeId": "eclipse-zero",
+      "rarity": "common",
+      "attack": 1342,
+      "defense": 1578,
+      "element": "aqua",
+      "traitId": "t-striker",
+      "abilityId": "ab-mirror-sigil",
+      "artworkUrl": null,
+      "artStyleSeed": 7,
+      "enabled": true
+    },
+    {
+      "id": "qg14-card-008",
+      "cardNumber": 8,
+      "nameEn": "Haruka Starfall",
+      "nameAr": "هاروكا سقوط النجم",
+      "animeId": "obsidian-ward",
+      "rarity": "uncommon",
+      "attack": 1619,
+      "defense": 1911,
+      "element": "volt",
+      "traitId": "t-sentinel",
+      "abilityId": "ab-tide-mend",
+      "artworkUrl": null,
+      "artStyleSeed": 8,
+      "enabled": true
+    },
+    {
+      "id": "qg14-card-009",
+      "cardNumber": 9,
+      "nameEn": "Jin Ironheart",
+      "nameAr": "جين قلب الحديد",
+      "animeId": "crimson-oath",
+      "rarity": "uncommon",
+      "attack": 1756,
+      "defense": 1424,
+      "element": "shadow",
+      "traitId": "t-vanguard",
+      "abilityId": "ab-gale-break",
+      "artworkUrl": null,
+      "artStyleSeed": 9,
+      "enabled": true
+    },
+    {
+      "id": "qg14-card-010",
+      "cardNumber": 10,
+      "nameEn": "Mika Stormweaver",
+      "nameAr": "ميكا ناسجة العاصفة",
+      "animeId": "aether-crown",
+      "rarity": "rare",
+      "attack": 2053,
+      "defense": 1777,
+      "element": "solar",
+      "traitId": "t-duelist",
+      "abilityId": "ab-iron-oath",
+      "artworkUrl": null,
+      "artStyleSeed": 10,
+      "enabled": true
+    },
+    {
+      "id": "qg14-card-011",
+      "cardNumber": 11,
+      "nameEn": "Toma Duskbringer",
+      "nameAr": "توما جالب الغسق",
+      "animeId": "velvet-blades",
+      "rarity": "rare",
+      "attack": 1510,
+      "defense": 1970,
+      "element": "wind",
+      "traitId": "t-bastion",
+      "abilityId": "ab-crimson-flare",
+      "artworkUrl": null,
+      "artStyleSeed": 11,
+      "enabled": true
+    },
+    {
+      "id": "qg14-card-012",
+      "cardNumber": 12,
+      "nameEn": "Yuki Glaciersong",
+      "nameAr": "يوكي أغنية الجليد",
+      "animeId": "solar-citadel",
+      "rarity": "epic",
+      "attack": 1867,
+      "defense": 1703,
+      "element": "earth",
+      "traitId": "t-mystic",
+      "abilityId": "ab-seal-lock",
+      "artworkUrl": null,
+      "artStyleSeed": 12,
+      "enabled": true
+    },
+    {
+      "id": "qg14-card-013",
+      "cardNumber": 13,
+      "nameEn": "Daiki Thunderfist",
+      "nameAr": "دايكي قبضة الرعد",
+      "animeId": "abyss-chronicle",
+      "rarity": "legendary",
+      "attack": 2284,
+      "defense": 2176,
+      "element": "arcane",
+      "traitId": "t-phantom",
+      "abilityId": "ab-ember-slash",
+      "artworkUrl": null,
+      "artStyleSeed": 13,
+      "enabled": true
+    },
+    {
+      "id": "qg14-card-014",
+      "cardNumber": 14,
+      "nameEn": "Noa Mirrorblade",
+      "nameAr": "نوا نصل المرآة",
+      "animeId": "tempest-school",
+      "rarity": "common",
+      "attack": 1621,
+      "defense": 1569,
+      "element": "flame",
+      "traitId": "t-sovereign",
+      "abilityId": "ab-arcane-veil",
+      "artworkUrl": null,
+      "artStyleSeed": 14,
+      "enabled": true
+    },
+    {
+      "id": "qg14-card-015",
+      "cardNumber": 15,
+      "nameEn": "Riku Emberfang",
+      "nameAr": "ريكو ناب الجمر",
+      "animeId": "eclipse-zero",
+      "rarity": "common",
+      "attack": 1758,
+      "defense": 1762,
+      "element": "aqua",
+      "traitId": "t-striker",
+      "abilityId": "ab-shadow-step",
+      "artworkUrl": null,
+      "artStyleSeed": 15,
+      "enabled": true
+    },
+    {
+      "id": "qg14-card-016",
+      "cardNumber": 16,
+      "nameEn": "Emi Dawnchant",
+      "nameAr": "إيمي ترنيمة الفجر",
+      "animeId": "obsidian-ward",
+      "rarity": "uncommon",
+      "attack": 1355,
+      "defense": 1415,
+      "element": "volt",
+      "traitId": "t-sentinel",
+      "abilityId": "ab-solar-aegis",
+      "artworkUrl": null,
+      "artStyleSeed": 16,
+      "enabled": true
+    },
+    {
+      "id": "qg14-card-017",
+      "cardNumber": 17,
+      "nameEn": "Shun Voidwalker",
+      "nameAr": "شون عابر الفراغ",
+      "animeId": "crimson-oath",
+      "rarity": "uncommon",
+      "attack": 1492,
+      "defense": 1608,
+      "element": "shadow",
+      "traitId": "t-vanguard",
+      "abilityId": "ab-dragon-roar",
+      "artworkUrl": null,
+      "artStyleSeed": 17,
+      "enabled": true
+    },
+    {
+      "id": "qg14-card-018",
+      "cardNumber": 18,
+      "nameEn": "Aoi Tidecaller",
+      "nameAr": "آوي منادية المد",
+      "animeId": "aether-crown",
+      "rarity": "rare",
+      "attack": 1789,
+      "defense": 1961,
+      "element": "solar",
+      "traitId": "t-duelist",
+      "abilityId": "ab-volt-rush",
+      "artworkUrl": null,
+      "artStyleSeed": 18,
+      "enabled": true
+    },
+    {
+      "id": "qg14-card-019",
+      "cardNumber": 19,
+      "nameEn": "Kuro Ashwarden",
+      "nameAr": "كورو حارس الرماد",
+      "animeId": "velvet-blades",
+      "rarity": "rare",
+      "attack": 1926,
+      "defense": 1474,
+      "element": "wind",
+      "traitId": "t-bastion",
+      "abilityId": "ab-mirror-sigil",
+      "artworkUrl": null,
+      "artStyleSeed": 19,
+      "enabled": true
+    },
+    {
+      "id": "qg14-card-020",
+      "cardNumber": 20,
+      "nameEn": "Mei Zephyrlance",
+      "nameAr": "مي رمح النسيم",
+      "animeId": "solar-citadel",
+      "rarity": "epic",
+      "attack": 2283,
+      "defense": 1887,
+      "element": "earth",
+      "traitId": "t-mystic",
+      "abilityId": "ab-tide-mend",
+      "artworkUrl": null,
+      "artStyleSeed": 20,
+      "enabled": true
+    },
+    {
+      "id": "qg14-card-021",
+      "cardNumber": 21,
+      "nameEn": "Ryo Stonecrest",
+      "nameAr": "ريو تاج الصخر",
+      "animeId": "abyss-chronicle",
+      "rarity": "legendary",
+      "attack": 2020,
+      "defense": 2360,
+      "element": "arcane",
+      "traitId": "t-phantom",
+      "abilityId": "ab-gale-break",
+      "artworkUrl": null,
+      "artStyleSeed": 21,
+      "enabled": true
+    },
+    {
+      "id": "qg14-card-022",
+      "cardNumber": 22,
+      "nameEn": "Hina Runekeeper",
+      "nameAr": "هينا حارسة الرموز",
+      "animeId": "tempest-school",
+      "rarity": "common",
+      "attack": 1357,
+      "defense": 1753,
+      "element": "flame",
+      "traitId": "t-sovereign",
+      "abilityId": "ab-iron-oath",
+      "artworkUrl": null,
+      "artStyleSeed": 22,
+      "enabled": true
+    },
+    {
+      "id": "qg14-card-023",
+      "cardNumber": 23,
+      "nameEn": "Satoshi Suncrest",
+      "nameAr": "ساتوشي تاج الشمس",
+      "animeId": "eclipse-zero",
+      "rarity": "common",
+      "attack": 1494,
+      "defense": 1266,
+      "element": "aqua",
+      "traitId": "t-striker",
+      "abilityId": "ab-crimson-flare",
+      "artworkUrl": null,
+      "artStyleSeed": 23,
+      "enabled": true
+    },
+    {
+      "id": "qg14-card-024",
+      "cardNumber": 24,
+      "nameEn": "Nagi Moonveil",
+      "nameAr": "ناغي حجاب القمر",
+      "animeId": "obsidian-ward",
+      "rarity": "uncommon",
+      "attack": 1771,
+      "defense": 1599,
+      "element": "volt",
+      "traitId": "t-sentinel",
+      "abilityId": "ab-seal-lock",
+      "artworkUrl": null,
+      "artStyleSeed": 24,
+      "enabled": true
+    },
+    {
+      "id": "qg14-card-025",
+      "cardNumber": 25,
+      "nameEn": "Kei Sparkblade",
+      "nameAr": "كي نصل الشرارة",
+      "animeId": "crimson-oath",
+      "rarity": "uncommon",
+      "attack": 1908,
+      "defense": 1792,
+      "element": "shadow",
+      "traitId": "t-vanguard",
+      "abilityId": "ab-ember-slash",
+      "artworkUrl": null,
+      "artStyleSeed": 25,
+      "enabled": true
+    },
+    {
+      "id": "qg14-card-026",
+      "cardNumber": 26,
+      "nameEn": "Faye Crystaleye",
+      "nameAr": "فاي عين الكريستال",
+      "animeId": "aether-crown",
+      "rarity": "rare",
+      "attack": 1525,
+      "defense": 1465,
+      "element": "solar",
+      "traitId": "t-duelist",
+      "abilityId": "ab-arcane-veil",
+      "artworkUrl": null,
+      "artStyleSeed": 26,
+      "enabled": true
+    },
+    {
+      "id": "qg14-card-027",
+      "cardNumber": 27,
+      "nameEn": "Takumi Gearwright",
+      "nameAr": "تاكومي صانع التروس",
+      "animeId": "velvet-blades",
+      "rarity": "rare",
+      "attack": 1662,
+      "defense": 1658,
+      "element": "wind",
+      "traitId": "t-bastion",
+      "abilityId": "ab-shadow-step",
+      "artworkUrl": null,
+      "artStyleSeed": 27,
+      "enabled": true
+    },
+    {
+      "id": "qg14-card-028",
+      "cardNumber": 28,
+      "nameEn": "Yoru Eclipsefang",
+      "nameAr": "يورو ناب الكسوف",
+      "animeId": "solar-citadel",
+      "rarity": "epic",
+      "attack": 2019,
+      "defense": 2071,
+      "element": "earth",
+      "traitId": "t-mystic",
+      "abilityId": "ab-solar-aegis",
+      "artworkUrl": null,
+      "artStyleSeed": 28,
+      "enabled": true
+    },
+    {
+      "id": "qg14-card-029",
+      "cardNumber": 29,
+      "nameEn": "Chiyo Petalguard",
+      "nameAr": "تشيو حارسة البتلات",
+      "animeId": "abyss-chronicle",
+      "rarity": "legendary",
+      "attack": 2436,
+      "defense": 2544,
+      "element": "arcane",
+      "traitId": "t-phantom",
+      "abilityId": "ab-dragon-roar",
+      "artworkUrl": null,
+      "artStyleSeed": 29,
+      "enabled": true
+    },
+    {
+      "id": "qg14-card-030",
+      "cardNumber": 30,
+      "nameEn": "Arata Flameborn",
+      "nameAr": "أراتا وليد اللهب",
+      "animeId": "tempest-school",
+      "rarity": "common",
+      "attack": 1773,
+      "defense": 1257,
+      "element": "flame",
+      "traitId": "t-sovereign",
+      "abilityId": "ab-volt-rush",
+      "artworkUrl": null,
+      "artStyleSeed": 30,
+      "enabled": true
+    },
+    {
+      "id": "qg14-card-031",
+      "cardNumber": 31,
+      "nameEn": "Rei Frostlance",
+      "nameAr": "ري رمح الجليد",
+      "animeId": "eclipse-zero",
+      "rarity": "common",
+      "attack": 1230,
+      "defense": 1450,
+      "element": "aqua",
+      "traitId": "t-striker",
+      "abilityId": "ab-mirror-sigil",
+      "artworkUrl": null,
+      "artStyleSeed": 31,
+      "enabled": true
+    },
+    {
+      "id": "qg14-card-032",
+      "cardNumber": 32,
+      "nameEn": "Kana Mistdancer",
+      "nameAr": "كانا راقصة الضباب",
+      "animeId": "obsidian-ward",
+      "rarity": "uncommon",
+      "attack": 1507,
+      "defense": 1783,
+      "element": "volt",
+      "traitId": "t-sentinel",
+      "abilityId": "ab-tide-mend",
+      "artworkUrl": null,
+      "artStyleSeed": 32,
+      "enabled": true
+    },
+    {
+      "id": "qg14-card-033",
+      "cardNumber": 33,
+      "nameEn": "Gaku Boulderfist",
+      "nameAr": "غاكو قبضة الصخر",
+      "animeId": "crimson-oath",
+      "rarity": "uncommon",
+      "attack": 1644,
+      "defense": 1296,
+      "element": "shadow",
+      "traitId": "t-vanguard",
+      "abilityId": "ab-gale-break",
+      "artworkUrl": null,
+      "artStyleSeed": 33,
+      "enabled": true
+    },
+    {
+      "id": "qg14-card-034",
+      "cardNumber": 34,
+      "nameEn": "Tsubasa Skydrift",
+      "nameAr": "تسوباسا طواف السماء",
+      "animeId": "aether-crown",
+      "rarity": "rare",
+      "attack": 1941,
+      "defense": 1649,
+      "element": "solar",
+      "traitId": "t-duelist",
+      "abilityId": "ab-iron-oath",
+      "artworkUrl": null,
+      "artStyleSeed": 34,
+      "enabled": true
+    },
+    {
+      "id": "qg14-card-035",
+      "cardNumber": 35,
+      "nameEn": "Shiori Tomebearer",
+      "nameAr": "شيوري حاملة المخطوطة",
+      "animeId": "velvet-blades",
+      "rarity": "rare",
+      "attack": 2078,
+      "defense": 1842,
+      "element": "wind",
+      "traitId": "t-bastion",
+      "abilityId": "ab-crimson-flare",
+      "artworkUrl": null,
+      "artStyleSeed": 35,
+      "enabled": true
+    },
+    {
+      "id": "qg14-card-036",
+      "cardNumber": 36,
+      "nameEn": "Zenith Knight",
+      "nameAr": "فارس الذروة",
+      "animeId": "solar-citadel",
+      "rarity": "epic",
+      "attack": 1755,
+      "defense": 2255,
+      "element": "earth",
+      "traitId": "t-mystic",
+      "abilityId": "ab-seal-lock",
+      "artworkUrl": null,
+      "artStyleSeed": 36,
+      "enabled": true
+    },
+    {
+      "id": "qg14-card-037",
+      "cardNumber": 37,
+      "nameEn": "Amane Silverbell",
+      "nameAr": "أماني جرس الفضة",
+      "animeId": "abyss-chronicle",
+      "rarity": "legendary",
+      "attack": 2172,
+      "defense": 2048,
+      "element": "arcane",
+      "traitId": "t-phantom",
+      "abilityId": "ab-ember-slash",
+      "artworkUrl": null,
+      "artStyleSeed": 37,
+      "enabled": true
+    },
+    {
+      "id": "qg14-card-038",
+      "cardNumber": 38,
+      "nameEn": "Hector Vale",
+      "nameAr": "هيكتور فايل",
+      "animeId": "tempest-school",
+      "rarity": "common",
+      "attack": 1509,
+      "defense": 1441,
+      "element": "flame",
+      "traitId": "t-sovereign",
+      "abilityId": "ab-arcane-veil",
+      "artworkUrl": null,
+      "artStyleSeed": 38,
+      "enabled": true
+    },
+    {
+      "id": "qg14-card-039",
+      "cardNumber": 39,
+      "nameEn": "Kira Redline",
+      "nameAr": "كيرا الخط الأحمر",
+      "animeId": "eclipse-zero",
+      "rarity": "common",
+      "attack": 1646,
+      "defense": 1634,
+      "element": "aqua",
+      "traitId": "t-striker",
+      "abilityId": "ab-shadow-step",
+      "artworkUrl": null,
+      "artStyleSeed": 39,
+      "enabled": true
+    },
+    {
+      "id": "qg14-card-040",
+      "cardNumber": 40,
+      "nameEn": "Dante Obsidian",
+      "nameAr": "دانتي السبج",
+      "animeId": "obsidian-ward",
+      "rarity": "uncommon",
+      "attack": 1923,
+      "defense": 1287,
+      "element": "volt",
+      "traitId": "t-sentinel",
+      "abilityId": "ab-solar-aegis",
+      "artworkUrl": null,
+      "artStyleSeed": 40,
+      "enabled": true
+    },
+    {
+      "id": "qg14-card-041",
+      "cardNumber": 41,
+      "nameEn": "Celeste Arc",
+      "nameAr": "سيليست آرك",
+      "animeId": "crimson-oath",
+      "rarity": "uncommon",
+      "attack": 1380,
+      "defense": 1480,
+      "element": "shadow",
+      "traitId": "t-vanguard",
+      "abilityId": "ab-dragon-roar",
+      "artworkUrl": null,
+      "artStyleSeed": 41,
+      "enabled": true
+    },
+    {
+      "id": "qg14-card-042",
+      "cardNumber": 42,
+      "nameEn": "Oren Duskblade",
+      "nameAr": "أورين نصل الغسق",
+      "animeId": "aether-crown",
+      "rarity": "rare",
+      "attack": 1677,
+      "defense": 1833,
+      "element": "solar",
+      "traitId": "t-duelist",
+      "abilityId": "ab-volt-rush",
+      "artworkUrl": null,
+      "artStyleSeed": 42,
+      "enabled": true
+    },
+    {
+      "id": "qg14-card-043",
+      "cardNumber": 43,
+      "nameEn": "Sena Frostbloom",
+      "nameAr": "سينا زهرة الصقيع",
+      "animeId": "velvet-blades",
+      "rarity": "rare",
+      "attack": 1814,
+      "defense": 2026,
+      "element": "wind",
+      "traitId": "t-bastion",
+      "abilityId": "ab-mirror-sigil",
+      "artworkUrl": null,
+      "artStyleSeed": 43,
+      "enabled": true
+    },
+    {
+      "id": "qg14-card-044",
+      "cardNumber": 44,
+      "nameEn": "Masaru Shield",
+      "nameAr": "ماسارو الدرع",
+      "animeId": "solar-citadel",
+      "rarity": "epic",
+      "attack": 2171,
+      "defense": 1759,
+      "element": "earth",
+      "traitId": "t-mystic",
+      "abilityId": "ab-tide-mend",
+      "artworkUrl": null,
+      "artStyleSeed": 44,
+      "enabled": true
+    },
+    {
+      "id": "qg14-card-045",
+      "cardNumber": 45,
+      "nameEn": "Lina Starlight",
+      "nameAr": "لينا ضوء النجم",
+      "animeId": "abyss-chronicle",
+      "rarity": "legendary",
+      "attack": 2588,
+      "defense": 2232,
+      "element": "arcane",
+      "traitId": "t-phantom",
+      "abilityId": "ab-gale-break",
+      "artworkUrl": null,
+      "artStyleSeed": 45,
+      "enabled": true
+    },
+    {
+      "id": "qg14-card-046",
+      "cardNumber": 46,
+      "nameEn": "Koji Stormbrand",
+      "nameAr": "كوجي وسم العاصفة",
+      "animeId": "tempest-school",
+      "rarity": "common",
+      "attack": 1245,
+      "defense": 1625,
+      "element": "flame",
+      "traitId": "t-sovereign",
+      "abilityId": "ab-iron-oath",
+      "artworkUrl": null,
+      "artStyleSeed": 46,
+      "enabled": true
+    },
+    {
+      "id": "qg14-card-047",
+      "cardNumber": 47,
+      "nameEn": "Mina Shadowcat",
+      "nameAr": "مينا طيف الظل",
+      "animeId": "eclipse-zero",
+      "rarity": "common",
+      "attack": 1382,
+      "defense": 1138,
+      "element": "aqua",
+      "traitId": "t-striker",
+      "abilityId": "ab-crimson-flare",
+      "artworkUrl": null,
+      "artStyleSeed": 47,
+      "enabled": true
+    },
+    {
+      "id": "qg14-card-048",
+      "cardNumber": 48,
+      "nameEn": "Kazuki Pyre",
+      "nameAr": "كازوكي المحرقة",
+      "animeId": "obsidian-ward",
+      "rarity": "uncommon",
+      "attack": 1659,
+      "defense": 1471,
+      "element": "volt",
+      "traitId": "t-sentinel",
+      "abilityId": "ab-seal-lock",
+      "artworkUrl": null,
+      "artStyleSeed": 48,
+      "enabled": true
+    },
+    {
+      "id": "qg14-card-049",
+      "cardNumber": 49,
+      "nameEn": "Elise Dawnward",
+      "nameAr": "إليز حارسة الفجر",
+      "animeId": "crimson-oath",
+      "rarity": "uncommon",
+      "attack": 1796,
+      "defense": 1664,
+      "element": "shadow",
+      "traitId": "t-vanguard",
+      "abilityId": "ab-ember-slash",
+      "artworkUrl": null,
+      "artStyleSeed": 49,
+      "enabled": true
+    },
+    {
+      "id": "qg14-card-050",
+      "cardNumber": 50,
+      "nameEn": "Tatsuya Fang",
+      "nameAr": "تاتسويا الناب",
+      "animeId": "aether-crown",
+      "rarity": "rare",
+      "attack": 2093,
+      "defense": 2017,
+      "element": "solar",
+      "traitId": "t-duelist",
+      "abilityId": "ab-arcane-veil",
+      "artworkUrl": null,
+      "artStyleSeed": 50,
+      "enabled": true
+    },
+    {
+      "id": "qg14-card-051",
+      "cardNumber": 51,
+      "nameEn": "Nori Earthshaker",
+      "nameAr": "نوري مزلزل الأرض",
+      "animeId": "velvet-blades",
+      "rarity": "rare",
+      "attack": 1550,
+      "defense": 1530,
+      "element": "wind",
+      "traitId": "t-bastion",
+      "abilityId": "ab-shadow-step",
+      "artworkUrl": null,
+      "artStyleSeed": 51,
+      "enabled": true
+    },
+    {
+      "id": "qg14-card-052",
+      "cardNumber": 52,
+      "nameEn": "Vira Hexblade",
+      "nameAr": "فيرا نصل اللعنة",
+      "animeId": "solar-citadel",
+      "rarity": "epic",
+      "attack": 1907,
+      "defense": 1943,
+      "element": "earth",
+      "traitId": "t-mystic",
+      "abilityId": "ab-solar-aegis",
+      "artworkUrl": null,
+      "artStyleSeed": 52,
+      "enabled": true
+    },
+    {
+      "id": "qg14-card-053",
+      "cardNumber": 53,
+      "nameEn": "Hayate Gale",
+      "nameAr": "هاياتي العاصفة",
+      "animeId": "abyss-chronicle",
+      "rarity": "legendary",
+      "attack": 2324,
+      "defense": 2416,
+      "element": "arcane",
+      "traitId": "t-phantom",
+      "abilityId": "ab-dragon-roar",
+      "artworkUrl": null,
+      "artStyleSeed": 53,
+      "enabled": true
+    },
+    {
+      "id": "qg14-card-054",
+      "cardNumber": 54,
+      "nameEn": "Iori Crimson",
+      "nameAr": "إيوري القرمزي",
+      "animeId": "tempest-school",
+      "rarity": "common",
+      "attack": 1661,
+      "defense": 1129,
+      "element": "flame",
+      "traitId": "t-sovereign",
+      "abilityId": "ab-volt-rush",
+      "artworkUrl": null,
+      "artStyleSeed": 54,
+      "enabled": true
+    },
+    {
+      "id": "qg14-card-055",
+      "cardNumber": 55,
+      "nameEn": "Saki Aether",
+      "nameAr": "ساكي الأثير",
+      "animeId": "eclipse-zero",
+      "rarity": "common",
+      "attack": 1798,
+      "defense": 1322,
+      "element": "aqua",
+      "traitId": "t-striker",
+      "abilityId": "ab-mirror-sigil",
+      "artworkUrl": null,
+      "artStyleSeed": 55,
+      "enabled": true
+    },
+    {
+      "id": "qg14-card-056",
+      "cardNumber": 56,
+      "nameEn": "Bastian Gold",
+      "nameAr": "باستيان الذهبي",
+      "animeId": "obsidian-ward",
+      "rarity": "uncommon",
+      "attack": 1395,
+      "defense": 1655,
+      "element": "volt",
+      "traitId": "t-sentinel",
+      "abilityId": "ab-tide-mend",
+      "artworkUrl": null,
+      "artStyleSeed": 56,
+      "enabled": true
+    },
+    {
+      "id": "qg14-card-057",
+      "cardNumber": 57,
+      "nameEn": "Kimi Volt",
+      "nameAr": "كيمي البرق",
+      "animeId": "crimson-oath",
+      "rarity": "uncommon",
+      "attack": 1532,
+      "defense": 1848,
+      "element": "shadow",
+      "traitId": "t-vanguard",
+      "abilityId": "ab-gale-break",
+      "artworkUrl": null,
+      "artStyleSeed": 57,
+      "enabled": true
+    },
+    {
+      "id": "qg14-card-058",
+      "cardNumber": 58,
+      "nameEn": "Nobu Ironwall",
+      "nameAr": "نوبو الجدار الحديدي",
+      "animeId": "aether-crown",
+      "rarity": "rare",
+      "attack": 1829,
+      "defense": 1521,
+      "element": "solar",
+      "traitId": "t-duelist",
+      "abilityId": "ab-iron-oath",
+      "artworkUrl": null,
+      "artStyleSeed": 58,
+      "enabled": true
+    },
+    {
+      "id": "qg14-card-059",
+      "cardNumber": 59,
+      "nameEn": "Yui Mistveil",
+      "nameAr": "يوي حجاب الضباب",
+      "animeId": "velvet-blades",
+      "rarity": "rare",
+      "attack": 1966,
+      "defense": 1714,
+      "element": "wind",
+      "traitId": "t-bastion",
+      "abilityId": "ab-crimson-flare",
+      "artworkUrl": null,
+      "artStyleSeed": 59,
+      "enabled": true
+    },
+    {
+      "id": "qg14-card-060",
+      "cardNumber": 60,
+      "nameEn": "Cyrus Abyss",
+      "nameAr": "سايرس الهاوية",
+      "animeId": "solar-citadel",
+      "rarity": "epic",
+      "attack": 2323,
+      "defense": 2127,
+      "element": "earth",
+      "traitId": "t-mystic",
+      "abilityId": "ab-seal-lock",
+      "artworkUrl": null,
+      "artStyleSeed": 60,
+      "enabled": true
+    },
+    {
+      "id": "qg14-card-061",
+      "cardNumber": 61,
+      "nameEn": "Rina Sunflare",
+      "nameAr": "رينا وهج الشمس",
+      "animeId": "abyss-chronicle",
+      "rarity": "legendary",
+      "attack": 2060,
+      "defense": 1920,
+      "element": "arcane",
+      "traitId": "t-phantom",
+      "abilityId": "ab-ember-slash",
+      "artworkUrl": null,
+      "artStyleSeed": 61,
+      "enabled": true
+    },
+    {
+      "id": "qg14-card-062",
+      "cardNumber": 62,
+      "nameEn": "Jiro Windedge",
+      "nameAr": "جيرو حد الرياح",
+      "animeId": "tempest-school",
+      "rarity": "common",
+      "attack": 1397,
+      "defense": 1313,
+      "element": "flame",
+      "traitId": "t-sovereign",
+      "abilityId": "ab-arcane-veil",
+      "artworkUrl": null,
+      "artStyleSeed": 62,
+      "enabled": true
+    },
+    {
+      "id": "qg14-card-063",
+      "cardNumber": 63,
+      "nameEn": "Momo Runesong",
+      "nameAr": "مومو أنشودة الرموز",
+      "animeId": "eclipse-zero",
+      "rarity": "common",
+      "attack": 1534,
+      "defense": 1506,
+      "element": "aqua",
+      "traitId": "t-striker",
+      "abilityId": "ab-shadow-step",
+      "artworkUrl": null,
+      "artStyleSeed": 63,
+      "enabled": true
+    },
+    {
+      "id": "qg14-card-064",
+      "cardNumber": 64,
+      "nameEn": "Ares Flameheart",
+      "nameAr": "آريس قلب اللهب",
+      "animeId": "obsidian-ward",
+      "rarity": "uncommon",
+      "attack": 1811,
+      "defense": 1839,
+      "element": "volt",
+      "traitId": "t-sentinel",
+      "abilityId": "ab-solar-aegis",
+      "artworkUrl": null,
+      "artStyleSeed": 64,
+      "enabled": true
+    }
+  ],
+  "anime": [
+    {
+      "id": "crimson-oath",
+      "titleEn": "Crimson Oath",
+      "titleAr": "قسم القرمزي",
+      "genre": "Action"
+    },
+    {
+      "id": "aether-crown",
+      "titleEn": "Aether Crown",
+      "titleAr": "تاج الأثير",
+      "genre": "Fantasy"
+    },
+    {
+      "id": "velvet-blades",
+      "titleEn": "Velvet Blades",
+      "titleAr": "الشفرات المخملية",
+      "genre": "Dark Fantasy"
+    },
+    {
+      "id": "solar-citadel",
+      "titleEn": "Solar Citadel",
+      "titleAr": "قلعة الشمس",
+      "genre": "Adventure"
+    },
+    {
+      "id": "abyss-chronicle",
+      "titleEn": "Abyss Chronicle",
+      "titleAr": "سجلات الهاوية",
+      "genre": "Mythic"
+    },
+    {
+      "id": "tempest-school",
+      "titleEn": "Tempest Academy",
+      "titleAr": "أكاديمية العاصفة",
+      "genre": "Shonen"
+    },
+    {
+      "id": "eclipse-zero",
+      "titleEn": "Eclipse Zero",
+      "titleAr": "الكسوف صفر",
+      "genre": "Sci-Fantasy"
+    },
+    {
+      "id": "obsidian-ward",
+      "titleEn": "Obsidian Ward",
+      "titleAr": "جناح السبج",
+      "genre": "Mystery"
+    },
+    {
+      "id": "anime-c499fe3d",
+      "titleEn": "Apothecary dairies",
+      "titleAr": "Apothecary dairies",
+      "genre": "Custom"
+    }
+  ],
+  "rarities": [
+    {
+      "id": "common",
+      "labelEn": "Common",
+      "labelAr": "عادية",
+      "order": 1,
+      "borderHex": "#7c6f75",
+      "badgeHex": "#6b5f65",
+      "glowHex": "rgba(124,111,117,0.2)"
+    },
+    {
+      "id": "uncommon",
+      "labelEn": "Uncommon",
+      "labelAr": "غير شائعة",
+      "order": 2,
+      "borderHex": "#34d399",
+      "badgeHex": "#059669",
+      "glowHex": "rgba(52,211,153,0.28)"
+    },
+    {
+      "id": "rare",
+      "labelEn": "Rare",
+      "labelAr": "نادرة",
+      "order": 3,
+      "borderHex": "#22d3ee",
+      "badgeHex": "#0891b2",
+      "glowHex": "rgba(34,211,238,0.34)"
+    },
+    {
+      "id": "epic",
+      "labelEn": "Epic",
+      "labelAr": "ملحمية",
+      "order": 4,
+      "borderHex": "#c084fc",
+      "badgeHex": "#9333ea",
+      "glowHex": "rgba(192,132,252,0.38)"
+    },
+    {
+      "id": "legendary",
+      "labelEn": "Legendary",
+      "labelAr": "أسطورية",
+      "order": 5,
+      "borderHex": "#f0cb72",
+      "badgeHex": "#b47f1c",
+      "glowHex": "rgba(240,203,114,0.45)"
+    },
+    {
+      "id": "mythic",
+      "labelEn": "Mythic",
+      "labelAr": "خرافية",
+      "order": 6,
+      "borderHex": "#fb7185",
+      "badgeHex": "#be123c",
+      "glowHex": "rgba(251,113,133,0.52)"
+    }
+  ],
+  "elements": [
+    {
+      "id": "flame",
+      "labelEn": "Flame",
+      "labelAr": "نار",
+      "colorHex": "#f97316",
+      "accentHex": "#7c2d12"
+    },
+    {
+      "id": "aqua",
+      "labelEn": "Aqua",
+      "labelAr": "ماء",
+      "colorHex": "#22d3ee",
+      "accentHex": "#164e63"
+    },
+    {
+      "id": "volt",
+      "labelEn": "Volt",
+      "labelAr": "برق",
+      "colorHex": "#facc15",
+      "accentHex": "#713f12"
+    },
+    {
+      "id": "shadow",
+      "labelEn": "Shadow",
+      "labelAr": "ظل",
+      "colorHex": "#a855f7",
+      "accentHex": "#3b0764"
+    },
+    {
+      "id": "solar",
+      "labelEn": "Solar",
+      "labelAr": "شمس",
+      "colorHex": "#fbbf24",
+      "accentHex": "#78350f"
+    },
+    {
+      "id": "wind",
+      "labelEn": "Wind",
+      "labelAr": "رياح",
+      "colorHex": "#34d399",
+      "accentHex": "#064e3b"
+    },
+    {
+      "id": "earth",
+      "labelEn": "Earth",
+      "labelAr": "أرض",
+      "colorHex": "#d97706",
+      "accentHex": "#451a03"
+    },
+    {
+      "id": "arcane",
+      "labelEn": "Arcane",
+      "labelAr": "سحر",
+      "colorHex": "#60a5fa",
+      "accentHex": "#1e3a8a"
+    }
+  ],
+  "traits": [
+    {
+      "id": "t-vanguard",
+      "nameEn": "Vanguard",
+      "nameAr": "طليعة",
+      "descriptionEn": "Gains momentum in early clashes.",
+      "descriptionAr": "يكتسب أفضلية في الجولات المبكرة."
+    },
+    {
+      "id": "t-duelist",
+      "nameEn": "Duelist",
+      "nameAr": "مبارز",
+      "descriptionEn": "Built for direct one-on-one showdowns.",
+      "descriptionAr": "مصمم للمواجهات الفردية المباشرة."
+    },
+    {
+      "id": "t-bastion",
+      "nameEn": "Bastion",
+      "nameAr": "حصن",
+      "descriptionEn": "Holds firm against heavy strikes.",
+      "descriptionAr": "يصمد أمام الضربات القوية."
+    },
+    {
+      "id": "t-mystic",
+      "nameEn": "Mystic",
+      "nameAr": "روحاني",
+      "descriptionEn": "Channels arcane and elemental effects.",
+      "descriptionAr": "يسخّر القوى السحرية والعنصرية."
+    },
+    {
+      "id": "t-phantom",
+      "nameEn": "Phantom",
+      "nameAr": "شبح",
+      "descriptionEn": "Thrives on sudden tactical turns.",
+      "descriptionAr": "يتألق في التحولات التكتيكية المفاجئة."
+    },
+    {
+      "id": "t-sovereign",
+      "nameEn": "Sovereign",
+      "nameAr": "سيادي",
+      "descriptionEn": "Commands presence across the arena.",
+      "descriptionAr": "يفرض هيمنته على ساحة القتال."
+    },
+    {
+      "id": "t-striker",
+      "nameEn": "Striker",
+      "nameAr": "مهاجم",
+      "descriptionEn": "Focuses raw pressure on offense.",
+      "descriptionAr": "يركز الضغط الكامل على الهجوم."
+    },
+    {
+      "id": "t-sentinel",
+      "nameEn": "Sentinel",
+      "nameAr": "حارس",
+      "descriptionEn": "Specialized in defensive recovery.",
+      "descriptionAr": "متخصص في الدفاع واستعادة التوازن."
+    },
+    {
+      "id": "t-d2578dcf",
+      "nameEn": "Healer",
+      "nameAr": "Healer",
+      "descriptionEn": "Healer",
+      "descriptionAr": "Healer"
+    }
+  ],
+  "abilities": [
+    {
+      "id": "ab-ember-slash",
+      "nameEn": "Ember Cleave",
+      "nameAr": "قطع الجمر",
+      "descriptionEn": "Judge may grant +350 ATK during this round resolution.",
+      "descriptionAr": "يمكن للحكم منح +350 للهجوم خلال حسم هذه الجولة.",
+      "category": "offense"
+    },
+    {
+      "id": "ab-arcane-veil",
+      "nameEn": "Arcane Veil",
+      "nameAr": "حجاب الأثير",
+      "descriptionEn": "Judge may negate 1 point of HP loss this round.",
+      "descriptionAr": "يمكن للحكم إلغاء نقطة ضرر واحدة في هذه الجولة.",
+      "category": "defense"
+    },
+    {
+      "id": "ab-shadow-step",
+      "nameEn": "Shadow Step",
+      "nameAr": "خطوة الظل",
+      "descriptionEn": "Judge may swap which stat (ATK or DEF) is compared this round.",
+      "descriptionAr": "يمكن للحكم تبديل الإحصاء المعتمد للمقارنة بين الهجوم والدفاع.",
+      "category": "tactical"
+    },
+    {
+      "id": "ab-solar-aegis",
+      "nameEn": "Solar Aegis",
+      "nameAr": "درع الشمس",
+      "descriptionEn": "Judge may boost DEF by +450 for this single clash.",
+      "descriptionAr": "يمكن للحكم رفع الدفاع بمقدار +450 في هذه المواجهة فقط.",
+      "category": "defense"
+    },
+    {
+      "id": "ab-dragon-roar",
+      "nameEn": "Abyssal Roar",
+      "nameAr": "زئير الهاوية",
+      "descriptionEn": "Judge may reduce the opposing card ATK by 400 this round.",
+      "descriptionAr": "يمكن للحكم خفض هجوم بطاقة الخصم بمقدار 400 في هذه الجولة.",
+      "category": "special"
+    },
+    {
+      "id": "ab-volt-rush",
+      "nameEn": "Volt Surge",
+      "nameAr": "اندفاع البرق",
+      "descriptionEn": "Judge may add +250 to both ATK and DEF in this round.",
+      "descriptionAr": "يمكن للحكم إضافة +250 لكل من الهجوم والدفاع في هذه الجولة.",
+      "category": "offense"
+    },
+    {
+      "id": "ab-mirror-sigil",
+      "nameEn": "Mirror Sigil",
+      "nameAr": "ختم المرآة",
+      "descriptionEn": "Judge may copy the opposing card base ATK before modifiers.",
+      "descriptionAr": "يمكن للحكم نسخ الهجوم الأساسي لبطاقة الخصم قبل التعديلات.",
+      "category": "counter"
+    },
+    {
+      "id": "ab-tide-mend",
+      "nameEn": "Tidal Mend",
+      "nameAr": "التئام المد",
+      "descriptionEn": "Judge may restore +1 HP when approving this ability.",
+      "descriptionAr": "يمكن للحكم استعادة +1 نقطة صحة عند الموافقة على هذه القدرة.",
+      "category": "defense"
+    },
+    {
+      "id": "ab-gale-break",
+      "nameEn": "Gale Break",
+      "nameAr": "كسر العاصفة",
+      "descriptionEn": "Judge may ignore opponent DEF bonuses for this clash.",
+      "descriptionAr": "يمكن للحكم تجاهل مكافآت دفاع الخصم خلال هذه الجولة.",
+      "category": "counter"
+    },
+    {
+      "id": "ab-iron-oath",
+      "nameEn": "Iron Oath",
+      "nameAr": "قسم الحديد",
+      "descriptionEn": "Prevent double HP penalty during a losing round if judge approves.",
+      "descriptionAr": "منع مضاعفة خسارة الصحة عند خسارة الجولة بموافقة الحكم.",
+      "category": "defense"
+    },
+    {
+      "id": "ab-crimson-flare",
+      "nameEn": "Crimson Flare",
+      "nameAr": "وهج القرمزي",
+      "descriptionEn": "High-stakes strike: judge may apply +1 bonus HP damage on win.",
+      "descriptionAr": "ضربة عالية المخاطرة: يمكن للحكم تطبيق ضرر إضافي +1 عند الفوز.",
+      "category": "offense"
+    },
+    {
+      "id": "ab-seal-lock",
+      "nameEn": "Sigil Seal",
+      "nameAr": "قيد الختم",
+      "descriptionEn": "Judge may deny an opposing ability request in the current round.",
+      "descriptionAr": "يمكن للحكم تعطيل طلب قدرة الخصم في الجولة الحالية.",
+      "category": "counter"
+    },
+    {
+      "id": "ab-b7d679f0",
+      "nameEn": "دواء",
+      "nameAr": "دواء",
+      "descriptionEn": "+2 HP",
+      "descriptionAr": "+2 HP",
+      "category": "special"
+    }
+  ],
+  "modes": [
+    {
+      "id": "standard",
+      "nameEn": "Standard Clash (10 Rounds)",
+      "nameAr": "مباراة قياسية (10 جولات)",
+      "descriptionEn": "30 unique cards dealt to each player, 10 starting HP, judge manages 10 core rounds.",
+      "descriptionAr": "30 بطاقة فريدة لكل لاعب و10 نقاط صحة مع إدارة يدوية لعشر جولات.",
+      "defaultRounds": 10,
+      "defaultHp": 10,
+      "cardsPerPlayer": 30
+    },
+    {
+      "id": "best_of_10",
+      "nameEn": "Arena Duel (15 Rounds)",
+      "nameAr": "نزال الحلبة (15 جولة)",
+      "descriptionEn": "Extended tactical duel with full 30-card decks and up to 15 judge-managed rounds.",
+      "descriptionAr": "نزال تكتيكي ممتد بمجموعة 30 بطاقة كاملة وحتى 15 جولة.",
+      "defaultRounds": 15,
+      "defaultHp": 10,
+      "cardsPerPlayer": 30
+    },
+    {
+      "id": "extended_30",
+      "nameEn": "Grand Championship (30 Rounds)",
+      "nameAr": "البطولة الكبرى (30 جولة)",
+      "descriptionEn": "Play through the entire 30-card ordered deck round by round with full audit history.",
+      "descriptionAr": "خوض كامل المجموعة المرتبة من 30 بطاقة جولة تلو الأخرى مع سجل كامل.",
+      "defaultRounds": 30,
+      "defaultHp": 10,
+      "cardsPerPlayer": 30
+    },
+    {
+      "id": "custom",
+      "nameEn": "Custom Format",
+      "nameAr": "تنسيق مخصص",
+      "descriptionEn": "Choose custom round count and starting HP tailored to tournament house rules.",
+      "descriptionAr": "حدد عدد الجولات ونقاط الصحة يدوياً وفق قوانين البطولة الخاصة.",
+      "defaultRounds": 6,
+      "defaultHp": 10,
+      "cardsPerPlayer": 30
+    }
+  ],
+  "settings": {
+    "defaultHp": 10,
+    "maxRounds": 30,
+    "cardsPerPlayer": 20,
+    "defaultLanguage": "en",
+    "defaultMode": "standard",
+    "allowJudgeHpCorrection": true
+  },
+  "matches": [
+    {
+      "id": "demo-clash-01",
+      "code": "QG14-SHOW",
+      "title": "Grand Arena Exhibition",
+      "description": "Exhibition match with a shuffled numbered card pool ready for judge selection.",
+      "modeId": "standard",
+      "totalRounds": 10,
+      "currentRound": 0,
+      "startingHp": 10,
+      "status": "preparation",
+      "cardPool": [
+        {
+          "number": 1,
+          "cardId": "qg14-card-002"
+        },
+        {
+          "number": 2,
+          "cardId": "qg14-card-024"
+        },
+        {
+          "number": 3,
+          "cardId": "qg14-card-042"
+        },
+        {
+          "number": 4,
+          "cardId": "qg14-card-027"
+        },
+        {
+          "number": 5,
+          "cardId": "qg14-card-035"
+        },
+        {
+          "number": 6,
+          "cardId": "qg14-card-023"
+        },
+        {
+          "number": 7,
+          "cardId": "qg14-card-044"
+        },
+        {
+          "number": 8,
+          "cardId": "qg14-card-030"
+        },
+        {
+          "number": 9,
+          "cardId": "qg14-card-032"
+        },
+        {
+          "number": 10,
+          "cardId": "qg14-card-017"
+        },
+        {
+          "number": 11,
+          "cardId": "qg14-card-048"
+        },
+        {
+          "number": 12,
+          "cardId": "qg14-card-031"
+        },
+        {
+          "number": 13,
+          "cardId": "qg14-card-050"
+        },
+        {
+          "number": 14,
+          "cardId": "qg14-card-045"
+        },
+        {
+          "number": 15,
+          "cardId": "qg14-card-039"
+        },
+        {
+          "number": 16,
+          "cardId": "qg14-card-033"
+        },
+        {
+          "number": 17,
+          "cardId": "qg14-card-037"
+        },
+        {
+          "number": 18,
+          "cardId": "qg14-card-007"
+        },
+        {
+          "number": 19,
+          "cardId": "qg14-card-026"
+        },
+        {
+          "number": 20,
+          "cardId": "qg14-card-059"
+        },
+        {
+          "number": 21,
+          "cardId": "qg14-card-019"
+        },
+        {
+          "number": 22,
+          "cardId": "qg14-card-003"
+        },
+        {
+          "number": 23,
+          "cardId": "qg14-card-034"
+        },
+        {
+          "number": 24,
+          "cardId": "qg14-card-001"
+        },
+        {
+          "number": 25,
+          "cardId": "qg14-card-013"
+        },
+        {
+          "number": 26,
+          "cardId": "qg14-card-054"
+        },
+        {
+          "number": 27,
+          "cardId": "qg14-card-010"
+        },
+        {
+          "number": 28,
+          "cardId": "qg14-card-028"
+        },
+        {
+          "number": 29,
+          "cardId": "qg14-card-018"
+        },
+        {
+          "number": 30,
+          "cardId": "qg14-card-004"
+        },
+        {
+          "number": 31,
+          "cardId": "qg14-card-051"
+        },
+        {
+          "number": 32,
+          "cardId": "qg14-card-057"
+        },
+        {
+          "number": 33,
+          "cardId": "qg14-card-038"
+        },
+        {
+          "number": 34,
+          "cardId": "qg14-card-055"
+        },
+        {
+          "number": 35,
+          "cardId": "qg14-card-046"
+        },
+        {
+          "number": 36,
+          "cardId": "qg14-card-041"
+        },
+        {
+          "number": 37,
+          "cardId": "qg14-card-040"
+        },
+        {
+          "number": 38,
+          "cardId": "qg14-card-060"
+        },
+        {
+          "number": 39,
+          "cardId": "qg14-card-009"
+        },
+        {
+          "number": 40,
+          "cardId": "qg14-card-012"
+        },
+        {
+          "number": 41,
+          "cardId": "qg14-card-029"
+        },
+        {
+          "number": 42,
+          "cardId": "qg14-card-016"
+        },
+        {
+          "number": 43,
+          "cardId": "qg14-card-008"
+        },
+        {
+          "number": 44,
+          "cardId": "qg14-card-053"
+        },
+        {
+          "number": 45,
+          "cardId": "qg14-card-005"
+        },
+        {
+          "number": 46,
+          "cardId": "qg14-card-047"
+        },
+        {
+          "number": 47,
+          "cardId": "qg14-card-052"
+        },
+        {
+          "number": 48,
+          "cardId": "qg14-card-049"
+        },
+        {
+          "number": 49,
+          "cardId": "qg14-card-015"
+        },
+        {
+          "number": 50,
+          "cardId": "qg14-card-043"
+        },
+        {
+          "number": 51,
+          "cardId": "qg14-card-006"
+        },
+        {
+          "number": 52,
+          "cardId": "qg14-card-021"
+        },
+        {
+          "number": 53,
+          "cardId": "qg14-card-062"
+        },
+        {
+          "number": 54,
+          "cardId": "qg14-card-056"
+        },
+        {
+          "number": 55,
+          "cardId": "qg14-card-014"
+        },
+        {
+          "number": 56,
+          "cardId": "qg14-card-063"
+        },
+        {
+          "number": 57,
+          "cardId": "qg14-card-025"
+        },
+        {
+          "number": 58,
+          "cardId": "qg14-card-022"
+        },
+        {
+          "number": 59,
+          "cardId": "qg14-card-020"
+        },
+        {
+          "number": 60,
+          "cardId": "qg14-card-064"
+        },
+        {
+          "number": 61,
+          "cardId": "qg14-card-011"
+        },
+        {
+          "number": 62,
+          "cardId": "qg14-card-036"
+        },
+        {
+          "number": 63,
+          "cardId": "qg14-card-058"
+        },
+        {
+          "number": 64,
+          "cardId": "qg14-card-061"
+        }
+      ],
+      "cardsRevealed": false,
+      "createdAt": "2026-12-31T03:01:50.376Z",
+      "judgeToken": "VOLCXJp23AuuIlL36Coc3SJT",
+      "p1Token": "GbjVSZkd9HLu9bJu8Fy8BZIN",
+      "p2Token": "KR2BgYRgwwtd5jIHh-HaP5KF",
+      "players": {
+        "p1": {
+          "name": "Kaito",
+          "hp": 10,
+          "maxHp": 10,
+          "orderSaved": false,
+          "orderConfirmed": false,
+          "ready": false,
+          "connected": false,
+          "selectedNumbers": [],
+          "assignedCardIds": [],
+          "orderedCardIds": []
+        },
+        "p2": {
+          "name": "Lyra",
+          "hp": 10,
+          "maxHp": 10,
+          "orderSaved": false,
+          "orderConfirmed": false,
+          "ready": false,
+          "connected": false,
+          "selectedNumbers": [],
+          "assignedCardIds": [],
+          "orderedCardIds": []
+        }
+      },
+      "rounds": [],
+      "abilityRequests": [],
+      "usedAbilityKeys": [],
+      "events": [
+        {
+          "id": "ev-71c0e38e-e43b-4ee0-9d29-cd2b602c5103",
+          "matchId": "demo-clash-01",
+          "type": "match_created",
+          "actorRole": "system",
+          "actorName": "System",
+          "timestamp": "2026-12-31T03:01:50.376Z",
+          "summaryEn": "Exhibition match created with 64 mystery numbered cards (10 rounds).",
+          "summaryAr": "تم إنشاء المباراة الاستعراضية مع لوحة من 64 بطاقة مرقمة ومخفية (10 جولات)."
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,6 @@
+{
+  "name": "QG14 Card Clash",
+  "description": "Judge-controlled competitive anime trading card battle management platform with independent Judge, Player 1, and Player 2 interfaces, real-time WebSocket synchronization, 3:4 cards, manual HP tracking, and ability approvals.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

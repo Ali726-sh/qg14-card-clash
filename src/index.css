@@ -1,0 +1,80 @@
+@import "tailwindcss";
+
+@theme {
+  --font-display: "Cinzel", "Cairo", serif;
+  --font-body: "Plus Jakarta Sans", "Cairo", system-ui, sans-serif;
+  --font-mono: "JetBrains Mono", ui-monospace, monospace;
+}
+
+@layer base {
+  html,
+  body {
+    background-color: #16050b;
+    color: #faf5f0;
+    font-family: var(--font-body);
+    overflow-x: hidden;
+  }
+
+  html[dir="rtl"] body {
+    font-family: "Cairo", "Plus Jakarta Sans", system-ui, sans-serif;
+  }
+
+  button,
+  [role="button"] {
+    cursor: pointer;
+  }
+
+  button:disabled {
+    cursor: not-allowed;
+  }
+
+  :focus-visible {
+    outline: 2px solid #f0cb72;
+    outline-offset: 2px;
+  }
+}
+
+.font-display {
+  font-family: var(--font-display);
+}
+
+.tabular-nums {
+  font-variant-numeric: tabular-nums;
+}
+
+/* Deep burgundy & gold subtle surface textures */
+.qg-surface {
+  background: linear-gradient(165deg, rgba(56, 15, 30, 0.96) 0%, rgba(32, 8, 17, 0.98) 100%);
+  border: 1px solid rgba(212, 166, 74, 0.24);
+}
+
+.qg-surface-elevated {
+  background: linear-gradient(165deg, rgba(68, 18, 36, 0.98) 0%, rgba(38, 10, 21, 0.99) 100%);
+  border: 1px solid rgba(212, 166, 74, 0.34);
+  box-shadow: 0 18px 40px -24px rgba(0, 0, 0, 0.85);
+}
+
+.qg-gold-button {
+  background: linear-gradient(135deg, #f3d27d 0%, #d4a64a 55%, #b58328 100%);
+  color: #1a070d;
+  border: 1px solid rgba(255, 232, 168, 0.5);
+  box-shadow: 0 8px 20px -12px rgba(212, 166, 74, 0.7);
+}
+
+.qg-gold-button:hover:not(:disabled) {
+  filter: brightness(1.06);
+}
+
+.qg-scrollbar::-webkit-scrollbar {
+  width: 6px;
+  height: 6px;
+}
+
+.qg-scrollbar::-webkit-scrollbar-track {
+  background: rgba(20, 4, 10, 0.6);
+}
+
+.qg-scrollbar::-webkit-scrollbar-thumb {
+  background: rgba(212, 166, 74, 0.35);
+  border-radius: 9999px;
+}
